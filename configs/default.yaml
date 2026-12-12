@@ -1,0 +1,50 @@
+# ============================================================
+# 热成像触发缺陷检出 · 复现项目配置
+# 背景：工业红外相机触发缺陷自动检出
+# ============================================================
+seed: 42
+
+data:
+  root: data/synthetic
+  fps: 2                    # 抽帧率（窗内 2s × 2fps = 4 帧）
+  duration_s: 480           # 每台设备连续录像时长（8 分钟）
+  image_size: 64            # 合成热成像分辨率
+  regions: [CN, SEA, AF, EU]
+  devices_per_region: 3
+  test_region: EU           # 整国留出 → 跨域（OOD）测试
+  val_device: AF-03         # 验证设备（同国其余设备在训练集）
+  window_s: 2               # 滑窗长度 T
+  stride_s: 1               # 滑窗步长 S（50% 重叠）
+  temp_min: -10.0           # uint8 温度编码下界（℃）
+  temp_max: 90.0            # uint8 温度编码上界（℃）
+  positive_frame_ratio: 0.5 # 窗内至少一半帧有目标 → 窗口标签为 1
+
+model:
+  backbone: resnet50
+  pretrained: true
+  temporal: lstm            # lstm | attention | mean（消融用）
+  lstm_hidden: 256
+  dropout: 0.3
+  use_telemetry: true
+  image_size: 128           # 送入 ResNet 的输入尺寸
+
+train:
+  batch_size: 32
+  epochs: 12
+  lr: 0.0003
+  weight_decay: 0.0001
+  freeze_backbone_epochs: 1 # 先冻结 backbone 训分类头，再全量微调
+  loss: focal               # bce | focal
+  focal_gamma: 2.0
+  focal_alpha: 0.75
+  early_stop_patience: 4
+  num_workers: 2
+
+postprocess:
+  smooth_window: 3          # 概率滑动平均（秒）
+  merge_gap_s: 2            # 相邻正类片段合并的最大间隔
+  min_event_s: 1
+  tolerance_s: 2.0          # 与 PIR 时间戳匹配的时间容差（±2s）
+
+outputs:
+  root: outputs

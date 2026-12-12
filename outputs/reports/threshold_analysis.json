@@ -1,0 +1,368 @@
+{
+  "GBDT(手工特征)": {
+    "model": "GBDT(手工特征)",
+    "val_auc": 0.9570754716981132,
+    "test_auc": 0.9866400924636652,
+    "val_prob_mean": 0.1812870824740583,
+    "test_prob_mean": 0.1763882884981095,
+    "strategies": {
+      "val": {
+        "strategy": "val",
+        "threshold": 0.6990503136252084,
+        "window_f1": 0.898876404494382,
+        "window_precision": 0.8791208791208791,
+        "window_recall": 0.9195402298850575,
+        "missed_rate": 0.05714285714285714,
+        "false_trigger_rate": 0.1951219512195122,
+        "event_precision": 0.9428571428571428,
+        "event_recall": 0.868421052631579,
+        "n_model_events": 35,
+        "val_rate": 0.11482254697286012
+      },
+      "half": {
+        "strategy": "half",
+        "threshold": 0.5,
+        "window_f1": 0.8647214854111406,
+        "window_precision": 0.8029556650246306,
+        "window_recall": 0.9367816091954023,
+        "missed_rate": 0.10810810810810811,
+        "false_trigger_rate": 0.1951219512195122,
+        "event_precision": 0.8918918918918919,
+        "event_recall": 0.868421052631579,
+        "n_model_events": 37,
+        "val_rate": 0.11482254697286012
+      },
+      "prevalence": {
+        "strategy": "prevalence",
+        "threshold": 0.858706078692514,
+        "window_f1": 0.9085545722713865,
+        "window_precision": 0.9333333333333333,
+        "window_recall": 0.8850574712643678,
+        "missed_rate": 0.05714285714285714,
+        "false_trigger_rate": 0.1951219512195122,
+        "event_precision": 0.9428571428571428,
+        "event_recall": 0.868421052631579,
+        "n_model_events": 35,
+        "val_rate": 0.11482254697286012
+      },
+      "oracle": {
+        "strategy": "oracle",
+        "threshold": 0.9115720901450393,
+        "window_f1": 0.918429003021148,
+        "window_precision": 0.9681528662420382,
+        "window_recall": 0.8735632183908046,
+        "missed_rate": 0.08571428571428572,
+        "false_trigger_rate": 0.21951219512195122,
+        "event_precision": 0.9142857142857143,
+        "event_recall": 0.8421052631578947,
+        "n_model_events": 35,
+        "val_rate": 0.11482254697286012
+      }
+    }
+  },
+  "CNN+LSTM": {
+    "model": "CNN+LSTM",
+    "val_auc": 0.9699399656946827,
+    "test_auc": 0.9755553735404665,
+    "val_prob_mean": 0.09174086493006264,
+    "test_prob_mean": 0.2297409663139179,
+    "strategies": {
+      "val": {
+        "strategy": "val",
+        "threshold": 0.27305119199999983,
+        "window_f1": 0.6010733452593918,
+        "window_precision": 0.43636363636363634,
+        "window_recall": 0.9655172413793104,
+        "missed_rate": 0.19047619047619047,
+        "false_trigger_rate": 0.17073170731707318,
+        "event_precision": 0.8095238095238095,
+        "event_recall": 0.8947368421052632,
+        "n_model_events": 42,
+        "val_rate": 0.11482254697286012
+      },
+      "half": {
+        "strategy": "half",
+        "threshold": 0.5,
+        "window_f1": 0.6506986027944112,
+        "window_precision": 0.4984709480122324,
+        "window_recall": 0.9367816091954023,
+        "missed_rate": 0.18604651162790697,
+        "false_trigger_rate": 0.14634146341463414,
+        "event_precision": 0.813953488372093,
+        "event_recall": 0.9210526315789473,
+        "n_model_events": 43,
+        "val_rate": 0.11482254697286012
+      },
+      "prevalence": {
+        "strategy": "prevalence",
+        "threshold": 0.9175769199164927,
+        "window_f1": 0.8200589970501475,
+        "window_precision": 0.8424242424242424,
+        "window_recall": 0.7988505747126436,
+        "missed_rate": 0.05714285714285714,
+        "false_trigger_rate": 0.1951219512195122,
+        "event_precision": 0.9428571428571428,
+        "event_recall": 0.868421052631579,
+        "n_model_events": 35,
+        "val_rate": 0.11482254697286012
+      },
+      "oracle": {
+        "strategy": "oracle",
+        "threshold": 0.9341608349999999,
+        "window_f1": 0.8363636363636363,
+        "window_precision": 0.8846153846153846,
+        "window_recall": 0.7931034482758621,
+        "missed_rate": 0.08823529411764706,
+        "false_trigger_rate": 0.24390243902439024,
+        "event_precision": 0.9117647058823529,
+        "event_recall": 0.8157894736842105,
+        "n_model_events": 34,
+        "val_rate": 0.11482254697286012
+      }
+    }
+  },
+  "CNN+Mean": {
+    "model": "CNN+Mean",
+    "val_auc": 0.9497855917667238,
+    "test_auc": 0.9844923144128648,
+    "val_prob_mean": 0.07646001628893528,
+    "test_prob_mean": 0.21042253517473905,
+    "strategies": {
+      "val": {
+        "strategy": "val",
+        "threshold": 0.08231064999999985,
+        "window_f1": 0.46785225718194257,
+        "window_precision": 0.30700179533213645,
+        "window_recall": 0.9827586206896551,
+        "missed_rate": 0.3125,
+        "false_trigger_rate": 0.1951219512195122,
+        "event_precision": 0.6875,
+        "event_recall": 0.868421052631579,
+        "n_model_events": 48,
+        "val_rate": 0.11482254697286012
+      },
+      "half": {
+        "strategy": "half",
+        "threshold": 0.5,
+        "window_f1": 0.8098765432098766,
+        "window_precision": 0.70995670995671,
+        "window_recall": 0.9425287356321839,
+        "missed_rate": 0.2222222222222222,
+        "false_trigger_rate": 0.14634146341463414,
+        "event_precision": 0.7777777777777778,
+        "event_recall": 0.9210526315789473,
+        "n_model_events": 45,
+        "val_rate": 0.11482254697286012
+      },
+      "prevalence": {
+        "strategy": "prevalence",
+        "threshold": 0.8969184925887265,
+        "window_f1": 0.9144542772861357,
+        "window_precision": 0.9393939393939394,
+        "window_recall": 0.8908045977011494,
+        "missed_rate": 0.029411764705882353,
+        "false_trigger_rate": 0.1951219512195122,
+        "event_precision": 0.9705882352941176,
+        "event_recall": 0.868421052631579,
+        "n_model_events": 34,
+        "val_rate": 0.11482254697286012
+      },
+      "oracle": {
+        "strategy": "oracle",
+        "threshold": 0.8937838300000001,
+        "window_f1": 0.9208211143695014,
+        "window_precision": 0.9401197604790419,
+        "window_recall": 0.9022988505747126,
+        "missed_rate": 0.029411764705882353,
+        "false_trigger_rate": 0.1951219512195122,
+        "event_precision": 0.9705882352941176,
+        "event_recall": 0.868421052631579,
+        "n_model_events": 34,
+        "val_rate": 0.11482254697286012
+      }
+    }
+  },
+  "CNN 单帧": {
+    "model": "CNN 单帧",
+    "val_auc": 0.8054591049382717,
+    "test_auc": 0.8412903225806452,
+    "val_prob_mean": 0.05196212597791667,
+    "test_prob_mean": 0.41821826114027777,
+    "strategies": {
+      "val": {
+        "strategy": "val",
+        "threshold": 0.12215785908000011,
+        "window_f1": 0.26179875333926983,
+        "window_precision": 0.1518595041322314,
+        "window_recall": 0.9483870967741935,
+        "missed_rate": 0.5333333333333333,
+        "false_trigger_rate": 0.4878048780487805,
+        "event_precision": 0.4666666666666667,
+        "event_recall": 0.5526315789473685,
+        "n_model_events": 45,
+        "val_rate": 0.1
+      },
+      "half": {
+        "strategy": "half",
+        "threshold": 0.5,
+        "window_f1": 0.3266832917705736,
+        "window_precision": 0.20247295208655333,
+        "window_recall": 0.8451612903225807,
+        "missed_rate": 0.25,
+        "false_trigger_rate": 0.5609756097560976,
+        "event_precision": 0.75,
+        "event_recall": 0.47368421052631576,
+        "n_model_events": 24,
+        "val_rate": 0.1
+      },
+      "prevalence": {
+        "strategy": "prevalence",
+        "threshold": 0.8342454760000001,
+        "window_f1": 0.6020066889632107,
+        "window_precision": 0.625,
+        "window_recall": 0.5806451612903226,
+        "missed_rate": 0.21052631578947367,
+        "false_trigger_rate": 0.6341463414634146,
+        "event_precision": 0.7894736842105263,
+        "event_recall": 0.39473684210526316,
+        "n_model_events": 19,
+        "val_rate": 0.1
+      },
+      "oracle": {
+        "strategy": "oracle",
+        "threshold": 0.85412938,
+        "window_f1": 0.6459143968871596,
+        "window_precision": 0.8137254901960784,
+        "window_recall": 0.535483870967742,
+        "missed_rate": 0.14285714285714285,
+        "false_trigger_rate": 0.7073170731707317,
+        "event_precision": 0.8571428571428571,
+        "event_recall": 0.3157894736842105,
+        "n_model_events": 14,
+        "val_rate": 0.1
+      }
+    }
+  },
+  "CNN 去遥测": {
+    "model": "CNN 去遥测",
+    "val_auc": 0.9549742710120068,
+    "test_auc": 0.9730071622937542,
+    "val_prob_mean": 0.1018212177632568,
+    "test_prob_mean": 0.361517212101531,
+    "strategies": {
+      "val": {
+        "strategy": "val",
+        "threshold": 0.3621773119999985,
+        "window_f1": 0.45539280958721706,
+        "window_precision": 0.29636048526863085,
+        "window_recall": 0.9827586206896551,
+        "missed_rate": 0.23529411764705882,
+        "false_trigger_rate": 0.36585365853658536,
+        "event_precision": 0.7647058823529411,
+        "event_recall": 0.6842105263157895,
+        "n_model_events": 34,
+        "val_rate": 0.11482254697286012
+      },
+      "half": {
+        "strategy": "half",
+        "threshold": 0.5,
+        "window_f1": 0.4810126582278481,
+        "window_precision": 0.31843575418994413,
+        "window_recall": 0.9827586206896551,
+        "missed_rate": 0.2564102564102564,
+        "false_trigger_rate": 0.2926829268292683,
+        "event_precision": 0.7435897435897436,
+        "event_recall": 0.7631578947368421,
+        "n_model_events": 39,
+        "val_rate": 0.11482254697286012
+      },
+      "prevalence": {
+        "strategy": "prevalence",
+        "threshold": 0.9674998029227557,
+        "window_f1": 0.8082595870206489,
+        "window_precision": 0.8303030303030303,
+        "window_recall": 0.7873563218390804,
+        "missed_rate": 0.05714285714285714,
+        "false_trigger_rate": 0.1951219512195122,
+        "event_precision": 0.9428571428571428,
+        "event_recall": 0.868421052631579,
+        "n_model_events": 35,
+        "val_rate": 0.11482254697286012
+      },
+      "oracle": {
+        "strategy": "oracle",
+        "threshold": 0.975248525,
+        "window_f1": 0.8116883116883117,
+        "window_precision": 0.9328358208955224,
+        "window_recall": 0.7183908045977011,
+        "missed_rate": 0.06896551724137931,
+        "false_trigger_rate": 0.34146341463414637,
+        "event_precision": 0.9310344827586207,
+        "event_recall": 0.7105263157894737,
+        "n_model_events": 29,
+        "val_rate": 0.11482254697286012
+      }
+    }
+  },
+  "CNN 未校准": {
+    "model": "CNN 未校准",
+    "val_auc": 0.48595626072041165,
+    "test_auc": 0.44904715100881865,
+    "val_prob_mean": 0.16797522828810021,
+    "test_prob_mean": 0.1350549544467641,
+    "strategies": {
+      "val": {
+        "strategy": "val",
+        "threshold": 0.1686789376,
+        "window_f1": 0.0,
+        "window_precision": 0.0,
+        "window_recall": 0.0,
+        "missed_rate": 0.0,
+        "false_trigger_rate": 1.0,
+        "event_precision": 0.0,
+        "event_recall": 0.0,
+        "n_model_events": 0,
+        "val_rate": 0.11482254697286012
+      },
+      "half": {
+        "strategy": "half",
+        "threshold": 0.5,
+        "window_f1": 0.0,
+        "window_precision": 0.0,
+        "window_recall": 0.0,
+        "missed_rate": 0.0,
+        "false_trigger_rate": 1.0,
+        "event_precision": 0.0,
+        "event_recall": 0.0,
+        "n_model_events": 0,
+        "val_rate": 0.11482254697286012
+      },
+      "prevalence": {
+        "strategy": "prevalence",
+        "threshold": 0.1356817990605428,
+        "window_f1": 0.0943952802359882,
+        "window_precision": 0.09696969696969697,
+        "window_recall": 0.09195402298850575,
+        "missed_rate": 0.7647058823529411,
+        "false_trigger_rate": 0.9024390243902439,
+        "event_precision": 0.23529411764705882,
+        "event_recall": 0.10526315789473684,
+        "n_model_events": 17,
+        "val_rate": 0.11482254697286012
+      },
+      "oracle": {
+        "strategy": "oracle",
+        "threshold": 0.133822985,
+        "window_f1": 0.21614906832298136,
+        "window_precision": 0.12116991643454039,
+        "window_recall": 1.0,
+        "missed_rate": 0.0,
+        "false_trigger_rate": 0.926829268292683,
+        "event_precision": 1.0,
+        "event_recall": 0.07894736842105263,
+        "n_model_events": 3,
+        "val_rate": 0.11482254697286012
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+# Kaggle / WSL / Linux GPU 环境：PyTorch 主模型训练
+# 本机 Windows ARM64 无 PyTorch 官方 wheel，故训练在 Kaggle Notebooks 完成。
+# Kaggle 镜像通常已预装 torch/torchvision，下列版本仅作参考。
+#   pip install -r requirements-kaggle.txt
+torch>=2.2
+torchvision>=0.17
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.4
+scipy>=1.11
+matplotlib>=3.8
+seaborn>=0.13
+PyYAML>=6.0
+joblib>=1.3
+tqdm>=4.66

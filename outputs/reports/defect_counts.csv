@@ -1,0 +1,6 @@
+device_id,type,count
+EU-01,多抓,3
+EU-02,多抓,3
+EU-02,漏抓,1
+EU-03,多抓,2
+EU-03,漏抓,1

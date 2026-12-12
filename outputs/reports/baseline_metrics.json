@@ -1,0 +1,86 @@
+{
+  "dataset": {
+    "n_devices": 12,
+    "splits": {
+      "train": 8,
+      "test": 3,
+      "val": 1
+    },
+    "n_train_windows": 3832,
+    "n_val_windows": 479,
+    "n_test_windows": 1437,
+    "positive_rate_test": 0.12108559498956159
+  },
+  "model": {
+    "type": "HistGradientBoostingClassifier",
+    "n_features": 50,
+    "threshold": 0.6990503136252084,
+    "val": {
+      "threshold": 0.6990503136252084,
+      "n": 479,
+      "n_positive": 55,
+      "positive_rate": 0.11482254697286012,
+      "precision": 0.8113207547169812,
+      "recall": 0.7818181818181819,
+      "f1": 0.7962962962962963,
+      "accuracy": 0.954070981210856,
+      "tn": 414,
+      "fp": 10,
+      "fn": 12,
+      "tp": 43,
+      "roc_auc": 0.9570754716981132,
+      "pr_auc": 0.8709581973836386
+    },
+    "test": {
+      "threshold": 0.6990503136252084,
+      "n": 1437,
+      "n_positive": 174,
+      "positive_rate": 0.12108559498956159,
+      "precision": 0.8791208791208791,
+      "recall": 0.9195402298850575,
+      "f1": 0.898876404494382,
+      "accuracy": 0.9749478079331941,
+      "tn": 1241,
+      "fp": 22,
+      "fn": 14,
+      "tp": 160,
+      "roc_auc": 0.9866400924636652,
+      "pr_auc": 0.9605715286718582
+    }
+  },
+  "business": {
+    "n_devices": 3,
+    "n_model_events": 35,
+    "n_pir_triggers": 41,
+    "n_gt_events": 38,
+    "matched": 33,
+    "missed": 2,
+    "false_trigger": 8,
+    "missed_rate": 0.05714285714285714,
+    "false_trigger_rate": 0.1951219512195122,
+    "model_event_precision": 0.9428571428571428,
+    "model_event_recall": 0.868421052631579,
+    "missed_genuine": 2,
+    "missed_model_fp": 0,
+    "false_genuine": 5,
+    "false_model_fn": 3,
+    "pir_true_missed": 2,
+    "pir_true_false": 5,
+    "pir_true_missed_rate": 0.05263157894736842,
+    "pir_true_false_rate": 0.12195121951219512
+  },
+  "oracle": {
+    "n_gt_events": 38,
+    "n_pir_triggers": 41,
+    "true_missed": 2,
+    "true_false": 5,
+    "true_missed_rate": 0.05263157894736842,
+    "true_false_rate": 0.12195121951219512,
+    "pir_recall": 0.9473684210526315
+  },
+  "test_devices": [
+    "EU-01",
+    "EU-02",
+    "EU-03"
+  ]
+}

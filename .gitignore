@@ -1,0 +1,20 @@
+# 生成数据（可用 scripts/generate_data.py 重建）
+data/
+
+# 私有报告 / 原始数据
+report/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# 大文件 / 可选产物
+outputs/baseline_model.joblib
+outputs/reports/experiments_log.txt
+outputs/figures/iwildcam_*
+outputs/torch/
