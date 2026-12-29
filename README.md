@@ -4,6 +4,8 @@
 
 > 工业红外触发相机项目的复现。数据为物理启发的合成数据，所有指标均来自本仓库实际运行，**不代表任何生产系统**。
 
+> 报告（匿名版，去掉了姓名与学号）：[thermal-trigger-paper.pdf](thermal-trigger-paper.pdf)
+
 ## 问题
 
 野外红外触发相机依靠 PIR 感知红外辐射变化来触发抓拍。需要回答两个问题：
@@ -125,7 +127,7 @@ python scripts/train_cnn.py --tag no_telemetry --no-telemetry
 - 指标均来自**合成数据**，不是任何生产系统的指标。
 - 端到端实验使用的是约 3–5.5 万参数的**轻量 CNN**；仓库另有 ResNet-50 + LSTM 的代码路径，但未产出指标。
 - iWildCam 只使用元数据 / 预览图做外部效度讨论，未训练真实数据模型。
-- 课程 / 项目报告未包含在公开仓库中；如需详细报告可另行联系。
+- 课程 / 项目报告见 [thermal-trigger-paper.pdf](thermal-trigger-paper.pdf)（CIE6007 项目报告，匿名版：已去掉姓名与学号）。
 - PIR 召回率、误触发率是合成参数，不代表真实设备。
 
 ## License
